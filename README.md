@@ -1,5 +1,7 @@
-### EX5 Information Retrieval Using Boolean Model in Python
-### DATE: 
+[### EX5 Information Retrieval Using Boolean Model in Python
+### NAME: Arunmozhi Varman T
+### REG NO: 212223230022
+
 ### AIM: To implement Information Retrieval Using Boolean Model in Python.
 ### Description:
 <div align = "justify">
@@ -90,4 +92,8 @@ if __name__ == "__main__":
 
 ### Output:
 
+<img width="1711" height="345" alt="Screenshot 2026-11-23 234237" src="https://github.com/user-attachments/assets/9a1284c8-6080-4a3b-9f1a-7e2a66e2caa5" />
+
 ### Result:
+Thus, Implementation of Information Retrieval Using Boolean Model in Python is successfully completed.
+](https://github.com/ArunmozhiVarmanT/WDM_EXP5.git)
